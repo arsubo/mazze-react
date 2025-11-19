@@ -1,0 +1,5 @@
+{
+  "name": "NoNo Laberinto",
+  "description": "Un juego de laberinto generado aleatoriamente con un solucionador de caminos IA (A*).",
+  "requestFramePermissions": []
+}
