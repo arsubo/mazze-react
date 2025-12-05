@@ -8,10 +8,11 @@ interface MazeGridProps {
   endPos: Point;
   solutionPath: Point[];
   dinoIcon: React.ReactNode;
+  direction?: 'left' | 'right' | 'up' | 'down';
   className?: string;
 }
 
-export const MazeGrid: React.FC<MazeGridProps> = ({ maze, playerPos, endPos, solutionPath, dinoIcon, className }) => {
+export const MazeGrid: React.FC<MazeGridProps> = ({ maze, playerPos, endPos, solutionPath, dinoIcon, direction = 'right', className }) => {
   const height = maze.length;
   const width = maze[0].length;
 
@@ -57,7 +58,16 @@ export const MazeGrid: React.FC<MazeGridProps> = ({ maze, playerPos, endPos, sol
               {isPlayer && (
                 <div className="relative w-full h-full flex items-center justify-center z-20 drop-shadow-lg animate-bounce-short">
                     {/* Increased size from 120% to 160% to make it pop out of the cell more */}
-                    <div className="w-[160%] h-[160%]">
+                    <div 
+                      className="w-[160%] h-[160%] transition-all duration-300 ease-in-out"
+                      style={{
+                        transform: 
+                          direction === 'left' ? 'scaleX(-1)' :
+                          direction === 'right' ? 'scaleX(1)' :
+                          direction === 'up' ? 'rotate(-90deg)' :
+                          direction === 'down' ? 'rotate(90deg)' : 'none'
+                      }}
+                    >
                       {dinoIcon}
                     </div>
                 </div>

@@ -11,30 +11,34 @@ const MAZE_HEIGHT = 21;
 // Helper components for SVGs to allow easy color variations
 const RexIcon = ({ className }: { className: string }) => (
   <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" className={`w-full h-full ${className}`}>
-    <path d="M20 9C20 9 21 5 18 3C15 1 12 2 12 2C12 2 12 6 10 6C8 6 3 8 3 11C3 14 5 15 5 15L4 19L7 19L8 16C8 16 12 16 14 15C16 14 18 15 18 15L19 18L21 17L20 13C20 13 22 11 20 9Z" fill="currentColor" stroke="white" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
-    <circle cx="16" cy="6" r="1" fill="white"/>
+    <path d="M16 4C16 4 18 2 20 4C22 6 20 9 20 9L21 11C21 11 18 13 16 12C14 11 14 10 14 10L12 14C12 14 14 16 14 18L13 21L10 21L11 18C11 18 8 18 6 16C4 14 4 10 6 8C8 6 12 6 12 6L14 4L16 4Z" fill="currentColor" stroke="white" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+    <path d="M16 7C16 7.55 15.55 8 15 8C14.45 8 14 7.55 14 7C14 6.45 14.45 6 15 6C15.55 6 16 6.45 16 7Z" fill="white"/>
+    <path d="M14 13L16 14" stroke="white" strokeWidth="1.5" strokeLinecap="round"/>
   </svg>
 );
 
 const TriceraIcon = ({ className }: { className: string }) => (
   <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" className={`w-full h-full ${className}`}>
-    <path d="M20 14C20 14 21 10 18 9C15 8 13 10 13 10V8L11 5L9 8V10C9 10 4 11 4 14C4 17 6 18 6 18L5 21L8 21L9 18H14L15 21L18 21L17 18C17 18 20 17 20 14Z" fill="currentColor" stroke="white" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
-    <path d="M18 11L21 9" stroke="white" strokeWidth="1.5" strokeLinecap="round"/>
+    <path d="M21 14C21 17 19 19 16 19L15 22L12 22L13 19H10L11 22L8 22L7 19C4 19 2 17 2 14C2 11 4 9 7 9C8 9 9 9.5 10 10L12 7L14 10C15 9.5 16 9 17 9C20 9 21 11 21 14Z" fill="currentColor" stroke="white" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+    <path d="M17 9L19 6" stroke="white" strokeWidth="1.5" strokeLinecap="round"/>
+    <path d="M7 9L5 6" stroke="white" strokeWidth="1.5" strokeLinecap="round"/>
+    <path d="M12 7V4" stroke="white" strokeWidth="1.5" strokeLinecap="round"/>
   </svg>
 );
 
 const BrachioIcon = ({ className }: { className: string }) => (
   <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" className={`w-full h-full ${className}`}>
-    <path d="M17 4C17 4 20 3 21 5C22 7 20 8 20 8C20 8 18 12 18 14C18 16 15 18 12 18H8L7 21H4L5 18C5 18 2 16 2 14C2 11 6 10 6 10L12 8L15 4L17 4Z" fill="currentColor" stroke="white" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+    <path d="M18 15C18 18 16 20 13 20L12 23L9 23L10 20H7L8 23L5 23L4 20C2 20 2 18 2 16C2 13 4 11 7 11L10 11L12 5C12 3 14 2 16 2C18 2 19 3 19 5C19 6 18 7 17 7L15 12C17 12 18 13 18 15Z" fill="currentColor" stroke="white" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+    <circle cx="16" cy="4.5" r="0.5" fill="white"/>
   </svg>
 );
 
 const StegoIcon = ({ className }: { className: string }) => (
   <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" className={`w-full h-full ${className}`}>
-     <path d="M21 14C21 14 19 9 15 9C11 9 8 11 8 11C8 11 5 12 5 15C5 18 7 19 7 19L6 22L9 22L10 19H15L16 22L19 22L18 19C18 19 21 17 21 14Z" fill="currentColor" stroke="white" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
-     <path d="M11 8L11 6" stroke="currentColor" strokeWidth="2" strokeLinecap="round"/>
-     <path d="M15 8L16 5" stroke="currentColor" strokeWidth="2" strokeLinecap="round"/>
-     <path d="M7 12L6 10" stroke="currentColor" strokeWidth="2" strokeLinecap="round"/>
+    <path d="M20 15C20 18 18 20 15 20L14 23L11 23L12 20H9L10 23L7 23L6 20C3 20 2 18 2 15C2 12 4 10 7 10H15C18 10 20 12 20 15Z" fill="currentColor" stroke="white" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+    <path d="M7 10L9 6L11 10" fill="currentColor" stroke="white" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+    <path d="M11 10L13 5L15 10" fill="currentColor" stroke="white" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+    <path d="M15 10L17 6L19 10" fill="currentColor" stroke="white" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
   </svg>
 );
 
@@ -68,9 +72,11 @@ const App: React.FC = () => {
   const [solutionPath, setSolutionPath] = useState<Point[]>([]);
   const [gameWon, setGameWon] = useState(false);
   const [selectedDinoIndex, setSelectedDinoIndex] = useState(0);
+  const [direction, setDirection] = useState<'left' | 'right' | 'up' | 'down'>('right');
   
   // AI Solving State
   const [isAutoSolving, setIsAutoSolving] = useState(false);
+  const [countdown, setCountdown] = useState<number | null>(null);
   
   // Refs for intervals/timeouts
   const movementIntervalRef = useRef<number | null>(null);
@@ -191,6 +197,12 @@ const App: React.FC = () => {
       // Play Sound on successful move
       playMoveSound(dx, dy);
 
+      // Update direction
+      if (dx > 0) setDirection('right');
+      else if (dx < 0) setDirection('left');
+      else if (dy > 0) setDirection('down');
+      else if (dy < 0) setDirection('up');
+
       // Clear path if user moves manually to clean up UI
       if (solutionPath.length > 0) setSolutionPath([]);
 
@@ -267,46 +279,57 @@ const App: React.FC = () => {
     
     if (path.length > 0) {
         // 1. Show path immediately
-        // Slice(1) to avoid drawing over the current player position immediately
         const routeToFollow = path.slice(1);
         setSolutionPath(routeToFollow);
         setIsAutoSolving(true);
-
-        // 2. Wait 5 seconds
-        autoSolveTimeoutRef.current = window.setTimeout(() => {
-            
-            // 3. Auto move character
-            let stepIndex = 0;
-            
-            autoSolveIntervalRef.current = window.setInterval(() => {
-                if (stepIndex >= routeToFollow.length) {
-                    stopAutoSolve();
-                    return;
-                }
-
-                const nextStep = routeToFollow[stepIndex];
-                
-                // Calculate direction for sound (simplified)
-                // Use previous position to determine direction
-                setPlayerPos((current) => {
-                    const dx = nextStep.x - current.x;
-                    const dy = nextStep.y - current.y;
-                    playMoveSound(dx, dy);
-                    return nextStep;
-                });
-
-                // Check win on last step
-                if (stepIndex === routeToFollow.length - 1) {
-                    setGameWon(true);
-                    stopAutoSolve();
-                }
-
-                stepIndex++;
-            }, 150); // Speed of AI movement
-
-        }, 5000);
+        setCountdown(5); // Start countdown
     }
   };
+
+  // Handle Countdown and Auto-Move Start
+  useEffect(() => {
+    if (countdown === null) return;
+
+    if (countdown > 0) {
+        const timer = setTimeout(() => setCountdown(c => (c !== null ? c - 1 : null)), 1000);
+        return () => clearTimeout(timer);
+    } else {
+        // Countdown finished (0), start movement
+        setCountdown(null);
+        
+        const routeToFollow = solutionPath;
+        let stepIndex = 0;
+        
+        autoSolveIntervalRef.current = window.setInterval(() => {
+            if (stepIndex >= routeToFollow.length) {
+                stopAutoSolve();
+                return;
+            }
+
+            const nextStep = routeToFollow[stepIndex];
+            
+            setPlayerPos((current) => {
+                const dx = nextStep.x - current.x;
+                const dy = nextStep.y - current.y;
+                playMoveSound(dx, dy);
+                
+                if (dx > 0) setDirection('right');
+                else if (dx < 0) setDirection('left');
+                else if (dy > 0) setDirection('down');
+                else if (dy < 0) setDirection('up');
+
+                return nextStep;
+            });
+
+            if (stepIndex === routeToFollow.length - 1) {
+                setGameWon(true);
+                stopAutoSolve();
+            }
+
+            stepIndex++;
+        }, 150);
+    }
+  }, [countdown, solutionPath, stopAutoSolve]);
 
   // Helper for Directional Buttons
   const DirectionBtn = ({ dx, dy, icon: Icon, className }: { dx: number, dy: number, icon: React.ElementType, className?: string }) => (
@@ -411,6 +434,7 @@ const App: React.FC = () => {
             endPos={endPos} 
             solutionPath={solutionPath}
             dinoIcon={DINOSAURS[selectedDinoIndex].icon}
+            direction={direction}
             className="max-h-full max-w-full aspect-square shadow-xl"
         />
       </div>
@@ -429,6 +453,27 @@ const App: React.FC = () => {
       <div className="absolute bottom-1 right-2 text-[10px] text-white/20 font-light pointer-events-none">
         Dev by Arnoldo Suárez
       </div>
+
+      {/* Countdown Overlay */}
+      {countdown !== null && (
+        <div className="absolute inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-sm animate-in fade-in duration-300">
+            <div className="relative flex items-center justify-center">
+                {/* Animated rings */}
+                <div className="absolute inset-0 rounded-full border-4 border-blue-500/30 animate-[ping_1s_ease-in-out_infinite]" />
+                <div className="absolute inset-0 rounded-full border-4 border-blue-500 animate-pulse" />
+                
+                {/* Main Circle */}
+                <div className="relative bg-slate-900 rounded-full w-32 h-32 flex flex-col items-center justify-center border-4 border-blue-400 shadow-[0_0_50px_rgba(59,130,246,0.6)]">
+                    <span className="text-6xl font-black text-transparent bg-clip-text bg-gradient-to-b from-white to-blue-200 animate-bounce">
+                        {countdown}
+                    </span>
+                    <span className="text-[10px] text-blue-300 font-bold uppercase tracking-widest mt-1">
+                        Resolviendo
+                    </span>
+                </div>
+            </div>
+        </div>
+      )}
 
     </div>
   );
